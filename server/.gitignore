@@ -7,3 +7,6 @@ dist
 coverage
 .vscode
 .idea
+node_modules
+dist
+.env
